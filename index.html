@@ -34,16 +34,16 @@
 <footer><a class="brand" href="#home"><span class="brand-mark">L</span><span>LISLITE<small>CINEMA PRODUCTION</small></span></a><p>NGHỆ THUẬT · SÁNG TẠO · ĐIỆN ẢNH</p><span>© <span id="year"></span> LISLITE CINEMA PRODUCTION. BẢN QUYỀN ĐƯỢC BẢO LƯU.</span><a href="#home">TRỞ VỀ ĐẦU TRANG ↑</a></footer>
 <script>
 const projects=[
-["ĐẠT OZY - ĐỪNG GIẬN ANH NỮA","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=ĐẠT+OZY+Đừng+Giận+Anh+Nữa+Official+Music+Video"],
-["ĐẠT OZY - CẮT DUYÊN ÂM","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=ĐẠT+OZY+CẮT+DUYÊN+ÂM+Official+Music+Video"],
-["ĐẠT OZY - TĂNG CA ft. PIALINH","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=Đạt+Ozy+TĂNG+CA+PiaLinh+Official+Music+Video"],
-["ĐIỀU EM MUỐN - BÙI DUY NGỌC","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=ĐIỀU+EM+MUỐN+BÙI+DUY+NGỌC+Official+Music+Video"],
-["VŨ THỊNH - ĐỊNH VỊ SAI","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=Vũ+Thịnh+ĐỊNH+VỊ+SAI+Official+Music+Video"],
-["THÁNG NĂM ĐẸP NHẤT CUỘC ĐỜI - VŨ THỊNH","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=THÁNG+NĂM+ĐẸP+NHẤT+CUỘC+ĐỜI+Vũ+Thịnh"],
+["ĐẠT OZY - ĐỪNG GIẬN ANH NỮA","Video âm nhạc chính thức","https://www.youtube.com/watch?v=tyC_AW0jUic"],
+["ĐẠT OZY - CẮT DUYÊN ÂM","Video âm nhạc chính thức","https://www.youtube.com/watch?v=ROWGupqNlb4"],
+["ĐẠT OZY - TĂNG CA ft. PIALINH","Video âm nhạc chính thức","https://www.youtube.com/watch?v=Q9SHmtXmYik"],
+["ĐIỀU EM MUỐN - BÙI DUY NGỌC","Video âm nhạc chính thức","https://www.youtube.com/watch?v=b1nC4jLs5v8"],
+["VŨ THỊNH - ĐỊNH VỊ SAI","Video âm nhạc chính thức","https://www.youtube.com/watch?v=fcQqAXdkMIk"],
+["THÁNG NĂM ĐẸP NHẤT CUỘC ĐỜI - VŨ THỊNH","Video âm nhạc chính thức","https://www.youtube.com/watch?v=mWMSKyqt8N0"],
 ["TRƯỞNG THÀNH - PHẠM MINH THÀNH","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=Trưởng+Thành+Phạm+Minh+Thành+Official+MV"],
-["VẠN DẶM YÊU THƯƠNG - DƯƠNG PM x ĐẠT OZY","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=Vạn+Dặm+Yêu+Thương+Dương+PM+Đạt+Ozy"],
+["VẠN DẶM YÊU THƯƠNG - DƯƠNG PM x ĐẠT OZY","Video âm nhạc chính thức","https://www.youtube.com/watch?v=I3n9K4hvMBk"],
 ["MÊ HOẶC - DƯƠNG PM x ĐẠT Q","Video âm nhạc chính thức","https://www.youtube.com/results?search_query=Mê+Hoặc+Dương+PM+Đạt+Q"]];
-const photos=["https://img.youtube.com/vi/09ZallUkdcQ/hqdefault.jpg","https://img.youtube.com/vi/ROWGupqNlb4/hqdefault.jpg","https://img.youtube.com/vi/vlybnec0TDo/hqdefault.jpg","https://img.youtube.com/vi/b1nC4jLs5v8/hqdefault.jpg","photo-1478720568477-152d9b164e26","https://img.youtube.com/vi/mWMSKyqt8N0/hqdefault.jpg","https://img.youtube.com/vi/hM5FEOs5gDM/hqdefault.jpg","https://img.youtube.com/vi/I3n9K4hvMBk/hqdefault.jpg","photo-1500534314209-a25f2a9a9a7a"];
+const photos=["https://img.youtube.com/vi/tyC_AW0jUic/hqdefault.jpg","https://img.youtube.com/vi/ROWGupqNlb4/hqdefault.jpg","https://img.youtube.com/vi/Q9SHmtXmYik/hqdefault.jpg","https://img.youtube.com/vi/b1nC4jLs5v8/hqdefault.jpg","https://img.youtube.com/vi/fcQqAXdkMIk/hqdefault.jpg","https://img.youtube.com/vi/mWMSKyqt8N0/hqdefault.jpg","https://img.youtube.com/vi/hM5FEOs5gDM/hqdefault.jpg","https://img.youtube.com/vi/I3n9K4hvMBk/hqdefault.jpg","photo-1500534314209-a25f2a9a9a7a"];
 document.getElementById("workGrid").innerHTML=projects.map((p,i)=>'<a class="work-card" href="'+p[2]+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+(photos[i].startsWith("http")?photos[i]:"https://images.unsplash.com/"+photos[i]+"?auto=format&fit=crop&w=900&q=80")+'" alt="Hình ảnh dự án '+p[0]+'"><div class="work-info"><small>0'+(i+1)+' / VIDEO ÂM NHẠC</small><h3>'+p[0]+'</h3><span>'+p[1]+' ↗</span></div></a>').join("");
 const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav");toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open))});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false")}));document.getElementById("year").textContent=new Date().getFullYear();
 </script>
